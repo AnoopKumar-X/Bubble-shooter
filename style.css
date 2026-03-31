@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+#main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(167, 231, 210);
+}
+
+#panel {
+    overflow: hidden;
+    width: 60%;
+    height: 80%;
+    border-radius: 7px;
+    background-color: rgb(120, 136, 150);
+}
+
+#ptop {
+    padding: 0px 25%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  
+    height: 80px;
+    background-color: rgb(61, 102, 102);
+}
+
+.elem {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(52, 75, 75);
+    background-color: bisque;
+}
+
+#pbtm {
+    margin: 3px;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    flex-wrap: wrap;
+    height: 65%;
+    
+
+}
+
+.bubble {
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+align-content: center;
+    border-radius: 50px;
+    padding: 10px;
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+    font-weight: 700;
+    color: rgb(55, 55, 94);
+    background-color: aquamarine;
+}
+.bubble:hover{
+     background-color: rgb(54, 119, 97);
+}
+.gameover{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 60%;
+    gap: 10px;
+    width: auto;
+   
+    margin-top: 100px;
+}
+.gameover button{
+    padding:5px 15px ;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+       background-color: rgb(147, 221, 221);
+}
+#finalscore{
+
+ margin-left: 38%;
+} 
+@media (max-width:400px){
+#ptop{
+    display:flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+}
